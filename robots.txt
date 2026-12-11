@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# 文章归档：https://seeyouintokyo.github.io/axing-articles/
+# 主站：https://staraiwork.cn
+
+Sitemap: https://seeyouintokyo.github.io/axing-articles/sitemap.xml
+Sitemap: https://staraiwork.cn/sitemap.xml
